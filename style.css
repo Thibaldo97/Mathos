@@ -10,8 +10,8 @@ body {
 }
 
 h1 {
-  margin-bottom: 20px;
-  letter-spacing: 2px;
+  margin-bottom: 10px;
+  letter-spacing: 0px;
 }
 
 #day-number {
@@ -62,8 +62,8 @@ h1 {
 }
 
 .present {
-  background-color: #5D9253;
-  border-color: #5D9253;
+  background-color: #613A12;
+  border-color: #613A12;
   border-radius: 50%;
 }
 
@@ -93,7 +93,7 @@ h1 {
 }
 
 #share-btn:hover {
-  background-color: #D98327;
+  background-color: #613A12;
 }
 
 #share-btn:active {
@@ -105,7 +105,7 @@ h1 {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 0px;
   font-size: 1 rem;
   font-weight: italic;
   margin-bottom: 15px;
@@ -118,8 +118,9 @@ h1 {
 }
 
 .flame {
-  font-size: 1.5rem;
+  font-size: 1rem;
   animation: pulse 1.5s infinite alternate;
+  margin-right: 5px;
 }
 
 /* Animations des cases */
@@ -218,7 +219,7 @@ h1 {
 }
 
 .key.present {
-  background-color: #5D9253 !important; /* Jaune */
+  background-color: #613A12 !important; /* Jaune */
 }
 
 .key.absent {
@@ -342,7 +343,7 @@ footer a:hover {
 
 /* Couleurs des démos */
 .cell-demo.correct { background-color: #D98327; color: white; }
-.cell-demo.present { background-color: #5D9253; color: white; }
+.cell-demo.present { background-color: #613A12; color: white; }
 .cell-demo.absent { background-color: #2b2b2c; color: white; }
 
 #keyboard {
@@ -478,4 +479,99 @@ footer a:hover {
 .dist-bar.zero {
   background-color: transparent;
   color: #aaa;
+}
+
+/* Conteneur principal des jeux */
+.more-games-container {
+  margin: 30px auto 20px auto;
+  padding: 15px;
+  background-color: #121213;
+  border: 1px solid #333;
+  border-radius: 12px;
+  max-width: 480px; /* Légèrement élargi pour faire de la place */
+  text-align: left;
+}
+
+.more-games-container h3 {
+  font-size: 1rem;
+  margin: 0 0 12px 5px;
+  color: #fff;
+  text-align: center;
+}
+
+/* Grille en deux colonnes */
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Crée 2 colonnes égales */
+  gap: 8px;
+}
+
+/* Style de base d'une carte de jeu */
+.game-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  background-color: #1a1a1c;
+  border: 1px solid #2a2a2c;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.2s ease;
+}
+
+/* Style du jeu actif (cliquable) */
+
+.game-card.active-game:hover {
+  background-color: #242424;
+  transform: translateY(-2px);
+}
+
+/* Style des jeux à venir */
+.game-card.coming-soon {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* Icônes et textes */
+.game-icon {
+  font-size: 1.2rem;
+  min-width: 24px;
+  text-align: center;
+}
+
+.game-info {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* Évite que les textes longs ne débordent */
+}
+
+.game-info strong {
+  font-size: 0.85rem;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.game-info small {
+  font-size: 0.7rem;
+  color: #888888;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.game-badge {
+  display: inline-block;
+  background-color: #D98327; /* Fond transparent (ou change pour une couleur sombre si tu préfères) */
+  color: #ffffff;                 /* Texte en blanc */
+  border: 1px solid #D98327; /* Fine bordure blanche discrète */
+  padding: 4px 12px;              /* Espacement intérieur */
+  border-radius: 20px;            /* Coins bien arrondis (effet pilule) */
+  font-size: 0.75rem;             /* Petit texte élégant */
+  font-weight: bold;
+  letter-spacing: 0px;          /* Espacement des lettres pour un style pro */
+  box-shadow: 0 0 10px #D98327;
+  margin-bottom: 15px;
 }
