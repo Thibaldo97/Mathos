@@ -8,10 +8,11 @@
 </head>
 <body>
   <h1>MATHOS<span id="day-number"></span></h1>
+   <div class="game-badge">Trouvez le bon calcul !</div>
   <div class="streak-container">
   <span class="flame">🔥</span>
   <span id="streak-count">0</span>
-  <span class="streak-label">jours d'affilée</span><br>
+  <span class="streak-label"></span><br>
 </div>
   <div id="grid"></div>
   <div id="message"></div>
@@ -37,8 +38,8 @@
         <span><strong>Orange :</strong> Le chiffre ou le signe est bien placé.</span>
       </div>
       <div class="rule-item">
-        <span class="cell-demo present">V</span>
-        <span><strong>Vert :</strong> Le chiffre ou le signe est dans le calcul, mais mal placé.</span>
+        <span class="cell-demo present">M</span>
+        <span><strong>Marron :</strong> Le chiffre ou le signe est dans le calcul, mais mal placé.</span>
       </div>
       <div class="rule-item">
         <span class="cell-demo absent">N</span>
@@ -77,10 +78,56 @@
 
     <div id="guess-distribution" class="guess-distribution">
       <!-- Généré dynamiquement en JS -->
+
+      
     </div>
   </div>
 </div>
-  <footer>
+
+    <!-- Section des jeux Mutos -->
+<div class="more-games-container">
+  <h3>🎮 La galaxie des jeux Mutos</h3>
+  
+  <div class="games-grid">
+    <!-- Jeu actif (Le lien fonctionne) -->
+    <a href="https://mutos.netlify.app/" target="_blank" rel="noopener" class="game-card active-game">
+      <span class="game-icon">📔</span>
+      <div class="game-info">
+        <strong>Mutos</strong>
+        <small>Trouve le mot du jour</small>
+      </div>
+    </a>
+    
+    <a href="https://mutos.netlify.app/" target="_blank" rel="noopener" class="game-card active-game">
+      <span class="game-icon">🎥</span>
+      <div class="game-info">
+        <strong>Cinos</strong>
+        <small>Devine le film du jour</small>
+      </div>
+    </a>
+
+    <a href="https://mutos.netlify.app/" target="_blank" rel="noopener" class="game-card active-game">
+      <span class="game-icon">🌍</span>
+      <div class="game-info">
+        <strong>Geographos</strong>
+        <small>Trouve la ville, la région ou le pays</small>
+      </div>
+    </a>
+    
+
+    <!-- Jeux à venir (Grisés / Inactifs) -->
+    <div class="game-card coming-soon">
+      <span class="game-icon">❓</span>
+      <div class="game-info">
+        <strong>Nouveau jeu</strong>
+        <small>Bientôt disponible</small>
+      </div>
+    </div>
+
+  </div>
+</div>
+  
+<footer>
   <p>Créé par <a href="https://instagram.com/thibr.p" target="_blank" rel="noopener noreferrer">Thibaldo</a></p>
 </footer>
   <script src="script.js"></script>
